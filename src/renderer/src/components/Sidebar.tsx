@@ -42,12 +42,12 @@ export default function Sidebar(): JSX.Element {
 
   return (
     <div
-      className="app-sidebar shrink-0 overflow-y-auto border-r flex flex-col select-none sidebar-scroll-fade"
+      className="app-sidebar shrink-0 overflow-y-auto border-r flex flex-col select-none"
       style={{ borderColor: 'var(--color-border)', background: 'var(--color-sidebar)' }}
     >
       {/* Workspaces / nav links */}
-      <div className="px-2 pt-2.5 pb-1">
-        <div className="ch-section-label mb-1">工作台</div>
+      <div className="px-2 pt-3 pb-1">
+        <div className="ch-section-label mb-1.5">工作台</div>
         <div className="flex flex-col gap-0.5">
           <NavItem
             icon="ri-eye-line"
@@ -86,7 +86,7 @@ export default function Sidebar(): JSX.Element {
             }}
           />
         </div>
-        <div className="ch-section-label mt-2.5 mb-1">AI 智能</div>
+        <div className="ch-section-label mt-3 mb-1.5">AI 智能</div>
         <div className="flex flex-col gap-0.5">
           <NavItem
             icon="ri-sparkling-line"
@@ -119,7 +119,7 @@ export default function Sidebar(): JSX.Element {
             onClick={() => setPanel('diversity')}
           />
         </div>
-        <div className="ch-section-label mt-2.5 mb-1">
+        <div className="ch-section-label mt-3 mb-1.5">
           <span>Pro 高级</span>
           <button
             className="ch-pro-pill"

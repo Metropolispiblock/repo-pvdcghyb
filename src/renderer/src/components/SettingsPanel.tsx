@@ -515,8 +515,7 @@ const inputStyle: React.CSSProperties = {
   background: 'var(--color-surface)',
   border: '1px solid var(--color-border-strong)',
   color: 'var(--color-text)',
-  outline: 'none',
-  transition: 'border-color 0.16s ease, box-shadow 0.16s ease'
+  outline: 'none'
 }
 
 function Group({ title, children }: { title: string; children: React.ReactNode }): JSX.Element {
