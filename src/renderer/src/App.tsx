@@ -121,7 +121,7 @@ export default function App(): JSX.Element {
       <TopBar />
       <div className="flex flex-1 overflow-hidden">
         {!sidebarCollapsed && (
-          <div className="sidebar-transition animate-slide-in-right">
+          <div className="sidebar-transition animate-slide-in-left">
             <Sidebar />
           </div>
         )}

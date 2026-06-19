@@ -106,7 +106,7 @@ export default function TopBar(): JSX.Element {
           onChange={(e) => setSearch(e.target.value)}
           placeholder={semantic ? '语义搜索资讯…' : '搜索资讯…'}
           className="ch-input no-drag"
-          style={{ paddingLeft: 30, paddingRight: 64, width: 'clamp(150px, 22vw, 240px)' }}
+          style={{ paddingLeft: 30, paddingRight: 68, width: 'clamp(160px, 24vw, 260px)' }}
         />
         <button
           onClick={toggleSemantic}
@@ -129,7 +129,7 @@ export default function TopBar(): JSX.Element {
           <i className="ri-sparkling-2-line" style={{ fontSize: 14 }} />
         </button>
         {!search && (
-          <span className="absolute right-9 top-1/2 -translate-y-1/2 flex items-center gap-0.5 pointer-events-none">
+          <span className="absolute right-10 top-1/2 -translate-y-1/2 flex items-center gap-0.5 pointer-events-none">
             <span className="kbd">Ctrl</span>
             <span className="kbd">K</span>
           </span>
