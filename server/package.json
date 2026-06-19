@@ -1,0 +1,16 @@
+{
+  "name": "consulthub-share-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal zero-dependency share server for ConsultHub reports",
+  "type": "module",
+  "bin": {
+    "consulthub-share-server": "index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
